@@ -1,4 +1,4 @@
-# The Wandering Kettle — Knowledge Assistant (MCP · RAG · ReAct)
+# wandering-kettle-mcp-rag
 
 AI Engineering — Assignment 3 (individual)
 **Ibrahim Johar Farooqi** · 23K-0074 · BAI-7A · FAST-NUCES Karachi
